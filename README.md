@@ -112,10 +112,11 @@ Tip: Use a separate development project with no production destinations so local
 
 [Hooksnode](https://hooksnode.com) is a cloud webhook multiplexer: give a provider one inbound URL and fan out events to multiple destinations with automatic retries and replay. Delivery is at-least-once (Hooksnode does not add an `Idempotency-Key` header on delivery).
 
-Plans (in USD, as of 22 December 2026):
+Workspace plans (in USD, as of 28 December 2026, all with hard caps):
 
-- **Project plans:** project Free ($0, 100,000 credits/month, hard cap) and project Pro ($10/month, 1,000,000 credits/month, hard cap).
-- **Workspace tiers:** workspace Basic ($0, 3 members, 1 project, 30-day retention) and workspace Pro ($50/month, 10 members, 50 projects, 90-day retention).
+- **Free:** $0/month, 100,000 credits/month, 3 projects, 3 members, 30-day retention.
+- **Starter:** $50/month, 2,500,000 credits/month, 100 projects, 10 members, 90-day retention.
+- **Pro:** $200/month, 10,000,000 credits/month, 1,000 projects, 25 members, 90-day retention.
 
 ## Links
 
